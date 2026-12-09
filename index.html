@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Small free file tools that run in your browser</title>
+<meta name="description" content="Free, open-source tools that fix or convert specific file problems locally in your browser: calendar .ics UNTIL errors, OpenOffice XLSX, DJI DNG, Unity packages, subtitle encodings and more. Nothing is uploaded.">
+<style>
+:root{--bg:#f7f7f8;--fg:#18181b;--muted:#52525b;--card:#fff;--line:#e4e4e7;--accent:#0b63ce}
+@media (prefers-color-scheme:dark){:root{--bg:#111114;--fg:#ececf1;--muted:#a1a1aa;--card:#1b1b20;--line:#2c2c33;--accent:#6aa8ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:28px;line-height:1.25;margin:0 0 8px}
+p.sub{color:var(--muted);margin:0 0 24px}
+ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+li a{display:block;font-weight:600;color:var(--accent);text-decoration:none}
+li a:hover{text-decoration:underline}
+li span{display:block;color:var(--muted);font-size:14px;margin-top:2px}
+footer{color:var(--muted);font-size:13px;margin-top:28px}
+footer a{color:var(--accent);text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Small free file tools that run in your browser</h1>
+  <p class="sub">Each tool fixes or converts one specific file problem that people reported in open-source projects. Files are processed locally in your browser and are not uploaded. Every tool is free and MIT-licensed, and each page states exactly what was tested and what was not.</p>
+  <ul>
+    <li><a href="/ics-until-fix/">Fix “DTSTART is date local but UNTIL was not” in .ics files</a><span>Find and fix recurring calendar events whose UNTIL does not match DTSTART (Home Assistant, strict iCalendar parsers).</span></li>
+    <li><a href="/xlsx-repack/">Fix XLSX files that OpenOffice cannot open</a><span>Repack XLSX/DOCX/ODS files written with ZIP64-style headers (e.g. DBeaver exports) in the classic ZIP layout.</span></li>
+    <li><a href="/unitypackage-extract/">Extract the importable package from a .unitypackage</a><span>Inspect a .unitypackage, list its assets and extract the inner package (Google Play Games Plugin 2.3.0 workaround).</span></li>
+    <li><a href="/dng-uncompress/">Convert DJI predictor-6 DNG files to uncompressed DNG</a><span>Convert supported DJI lossless-JPEG DNGs to uncompressed DNG for RawSpeed compatibility.</span></li>
+    <li><a href="/text-to-utf8/">Convert CUE, subtitle and lyric files to UTF-8</a><span>Fix garbled Cyrillic/CJK text in CUE, SRT, ASS, VTT, LRC files or remove a UTF-8 BOM.</span></li>
+    <li><a href="/ext-mismatch-check/">Find photos whose extension does not match the content</a><span>Detect HEIC saved as .jpg and other extension/content mismatches in a folder.</span></li>
+    <li><a href="/webp-grab-to-png/">Convert WebP sprites to PNG and keep their offsets</a><span>Carry GZDoom/UZDoom WebP grAb sprite offsets over to PNG for Doom Builder and SLADE.</span></li>
+    <li><a href="/charx-to-png/">Convert a .charx character card to a PNG card</a><span>Turn a CHARX (Character Card V3) archive into a PNG card for apps that only import PNG.</span></li>
+    <li><a href="/freecad-cfg-merge/">Compare and restore FreeCAD settings</a><span>Compare an old and new FreeCAD user.cfg and restore selected groups.</span></li>
+    <li><a href="/dxf-precheck/">DXF pre-check for laser cutting</a><span>Find DXF problems that cause LightBurn import issues before you cut.</span></li>
+    <li><a href="/unroll-musicxml/">Unroll repeats in MusicXML</a><span>Write out repeats, voltas and D.C./D.S. jumps in a MusicXML score.</span></li>
+    <li><a href="/deno2node/">Deno to Node migration checker</a><span>List Deno-specific APIs in code you are moving to Node.js.</span></li>
+    <li><a href="/lastfm2lb/">Last.fm API to ListenBrainz checker</a><span>Check Last.fm API calls you are porting to ListenBrainz.</span></li>
+  </ul>
+  <footer>Made by bsw1223good. Not affiliated with the projects these tools help with. Source code: <a href="https://github.com/bsw1223good">github.com/bsw1223good</a>.</footer>
+</div>
+</body>
+</html>
